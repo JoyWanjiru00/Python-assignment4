@@ -1,0 +1,1 @@
+This is Joy Wanjiru's assignment.The python file contains the code for file opening and manipulation and also exceptionhandling. The file1.txt is the file that the user is supposed to input during file request.
